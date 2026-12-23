@@ -1,0 +1,20 @@
+{
+	"name": "ds_banking_adls",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_adls_fp",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": "landing"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

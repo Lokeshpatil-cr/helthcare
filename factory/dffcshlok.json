@@ -1,0 +1,16 @@
+{
+	"name": "dffcshlok",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7cd4ff52-cbef-4b8d-81c5-04c35b5a03d5",
+		"tenantId": "bf2a3b72-6985-4b0c-bcb4-2444fac03889"
+	}
+}
